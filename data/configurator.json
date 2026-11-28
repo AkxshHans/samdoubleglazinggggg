@@ -1,0 +1,22 @@
+{
+  "windows": {
+    "min_panel": 450,
+    "max_panel": 1000,
+    "max_panels": 5
+  },
+  "french": {
+    "door_min": 1000,
+    "door_max": 1600,
+    "side_min": 300
+  },
+  "bifold": {
+    "min_panel": 600,
+    "max_panel": 1000,
+    "max_panels": 7
+  },
+  "sliding": {
+    "min_panel": 800,
+    "max_panel": 1800,
+    "max_panels": 4
+  }
+}

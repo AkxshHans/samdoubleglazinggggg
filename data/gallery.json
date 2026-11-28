@@ -1,0 +1,67 @@
+{
+  "photos": [
+    {
+      "image": "/images/work-rosewood-french-doors.webp",
+      "title": "Rosewood uPVC French doors",
+      "category": "Doors",
+      "area": "",
+      "alt": "Rosewood-effect uPVC French doors fitted in a brick wall"
+    },
+    {
+      "image": "/images/work-white-french-door.webp",
+      "title": "White uPVC French door with side panel",
+      "category": "Doors",
+      "area": "",
+      "alt": "White uPVC door with a fixed glazed side panel"
+    },
+    {
+      "image": "/images/work-rosewood-window.webp",
+      "title": "Rosewood uPVC window",
+      "category": "Windows",
+      "area": "",
+      "alt": "Rosewood-effect uPVC casement window with top opener"
+    },
+    {
+      "image": "/images/work-white-windows-back-door.webp",
+      "title": "White uPVC windows and back door",
+      "category": "Windows",
+      "area": "",
+      "alt": "White uPVC windows and a half-glazed back door"
+    },
+    {
+      "image": "/images/work-back-door-windows.webp",
+      "title": "New back door and windows",
+      "category": "Doors",
+      "area": "",
+      "alt": "New white uPVC back door and windows fitted on a rear wall"
+    },
+    {
+      "image": "/images/work-roof-lantern.webp",
+      "title": "Roof lantern",
+      "category": "Roofs",
+      "area": "",
+      "alt": "White roof lantern fitted on a flat roof"
+    },
+    {
+      "image": "/images/ba-french-doors-after.webp",
+      "title": "Anthracite grey French doors",
+      "category": "Doors",
+      "area": "",
+      "alt": "Anthracite grey French doors with side panel"
+    },
+    {
+      "image": "/images/ba-front-door-after.webp",
+      "title": "White uPVC front door",
+      "category": "Doors",
+      "area": "",
+      "alt": "White uPVC front door with decorative glass"
+    },
+    {
+      "image": "/images/ba-garage-conversion-after.webp",
+      "title": "Glazed door and window in a garage opening",
+      "category": "Doors",
+      "area": "",
+      "alt": "Anthracite grey door and large window fitted where a garage door was"
+    }
+  ]
+}

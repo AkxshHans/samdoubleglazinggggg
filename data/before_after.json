@@ -1,0 +1,71 @@
+{
+  "items": [
+    {
+      "title": "Misted glass replaced",
+      "area": "",
+      "description": "Steamed-up double glazing swapped for a new sealed unit — same frame, clear view again.",
+      "service": "misted-glass-replacement",
+      "before": "/images/ba-misted-glass-2-before.webp",
+      "after": "/images/ba-misted-glass-2-after.webp"
+    },
+    {
+      "title": "Old opening fitted with new French doors",
+      "area": "",
+      "description": "Empty rear opening fitted with anthracite grey French doors and a glazed side panel.",
+      "service": [
+        "french-doors",
+        "new-windows-doors"
+      ],
+      "before": "/images/ba-french-doors-before.webp",
+      "after": "/images/ba-french-doors-after.webp"
+    },
+    {
+      "title": "Misted glass replaced",
+      "area": "",
+      "description": "Cloudy sealed unit replaced in the existing white uPVC frame.",
+      "service": "misted-glass-replacement",
+      "before": "/images/ba-misted-glass-before.webp",
+      "after": "/images/ba-misted-glass-after.webp"
+    },
+    {
+      "title": "Broken glass replaced",
+      "area": "",
+      "description": "Cracked glass unit replaced in the existing dark grey frame.",
+      "service": "double-glazed-glass-replacement",
+      "before": "/images/ba-broken-glass-before.webp",
+      "after": "/images/ba-broken-glass-after.webp"
+    },
+    {
+      "title": "Old front door replaced",
+      "area": "",
+      "description": "Worn painted front door replaced with a new white uPVC door.",
+      "service": "new-windows-doors",
+      "before": "/images/ba-front-door-before.webp",
+      "after": "/images/ba-front-door-after.webp"
+    },
+    {
+      "title": "Garage door replaced",
+      "area": "",
+      "description": "Up-and-over garage door replaced with an anthracite grey glazed door and window.",
+      "service": "new-windows-doors",
+      "before": "/images/ba-garage-conversion-before.webp",
+      "after": "/images/ba-garage-conversion-after.webp"
+    },
+    {
+      "title": "Bottom window hinge replaced",
+      "area": "",
+      "description": "Rusted, worn hinge replaced so the window opens and closes smoothly.",
+      "service": "window-door-repairs",
+      "before": "/images/ba-window-hinge-before.webp",
+      "after": "/images/ba-window-hinge-after.webp"
+    },
+    {
+      "title": "Top window hinge replaced",
+      "area": "",
+      "description": "Rusted top hinge replaced with a new stainless hinge.",
+      "service": "window-door-repairs",
+      "before": "/images/ba-window-hinge-top-before.webp",
+      "after": "/images/ba-window-hinge-top-after.webp"
+    }
+  ]
+}
