@@ -1,0 +1,134 @@
+# Admin panel settings (Decap CMS). Sign in with the GitHub account that owns the repository.
+backend:
+  name: github
+  repo: akxshhans/sam-double-glazing
+  branch: main
+  commit_messages:
+    update: "Update {{collection}} via admin"
+media_folder: "src/images/uploads"
+public_folder: "/images/uploads"
+site_url: https://samdoubleglazingltd.co.uk
+locale: en
+collections:
+  - name: content
+    label: "Website content"
+    editor: {preview: false}
+    files:
+      - label: "Reviews (shown on the site)"
+        name: reviews
+        file: data/reviews.json
+        fields:
+          - label: Reviews
+            name: reviews
+            widget: list
+            summary: "{{fields.name}} — {{fields.platform}}"
+            fields:
+              - {label: "Customer name (e.g. Sarah K.)", name: name, widget: string}
+              - {label: "Area (optional, e.g. Croydon)", name: area, widget: string, required: false}
+              - {label: Platform, name: platform, widget: select, options: ["Google", "MyBuilder", "MyJobQuote"]}
+              - {label: Stars, name: stars, widget: number, value_type: int, min: 1, max: 5, default: 5}
+              - {label: "Review text (copy it exactly)", name: text, widget: text}
+              - {label: "Date (optional)", name: date, widget: string, required: false}
+      - label: "Homepage slideshow (house photos)"
+        name: hero
+        file: data/hero.json
+        fields:
+          - label: "Slides (change every 2 seconds)"
+            name: slides
+            widget: list
+            summary: "{{fields.alt}}"
+            fields:
+              - {label: "Photo (landscape works best)", name: image, widget: image, choose_url: false}
+              - {label: "Short description for Google (e.g. Grey bi-fold doors, Croydon)", name: alt, widget: string}
+      - label: "Real results (before & after)"
+        name: before_after
+        file: data/before_after.json
+        fields:
+          - label: "Before & after pairs (up to 3 shown)"
+            name: items
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - {label: "Title (e.g. Misted glass replaced in the same frame)", name: title, widget: string}
+              - {label: "Area (e.g. Ilford)", name: area, widget: string}
+              - {label: "One-line description of the job", name: description, widget: string}
+              - {label: "Show on service page", name: service, widget: select, options: ["new-windows-doors", "upvc-windows", "aluminium-windows", "french-doors", "patio-doors", "bifold-doors", "aluminium-sliding-doors", "conservatories", "roof-lanterns", "misted-glass-replacement", "double-glazed-glass-replacement", "window-door-repairs"], required: false}
+              - {label: "Before photo", name: before, widget: image, choose_url: false}
+              - {label: "After photo (same angle if possible)", name: after, widget: image, choose_url: false}
+      - label: "Configurator size rules (mm)"
+        name: configurator
+        file: data/configurator.json
+        fields:
+          - label: Windows
+            name: windows
+            widget: object
+            fields:
+              - {label: "Smallest panel width", name: min_panel, widget: number, value_type: int}
+              - {label: "Largest panel width", name: max_panel, widget: number, value_type: int}
+              - {label: "Most panels", name: max_panels, widget: number, value_type: int}
+          - label: French doors
+            name: french
+            widget: object
+            fields:
+              - {label: "Smallest pair of doors (total width)", name: door_min, widget: number, value_type: int}
+              - {label: "Largest pair of doors (total width)", name: door_max, widget: number, value_type: int}
+              - {label: "Smallest side panel", name: side_min, widget: number, value_type: int}
+          - label: Bi-fold doors
+            name: bifold
+            widget: object
+            fields:
+              - {label: "Smallest panel width", name: min_panel, widget: number, value_type: int}
+              - {label: "Largest panel width", name: max_panel, widget: number, value_type: int}
+              - {label: "Most panels", name: max_panels, widget: number, value_type: int}
+          - label: Sliding doors
+            name: sliding
+            widget: object
+            fields:
+              - {label: "Smallest panel width", name: min_panel, widget: number, value_type: int}
+              - {label: "Largest panel width", name: max_panel, widget: number, value_type: int}
+              - {label: "Most panels", name: max_panels, widget: number, value_type: int}
+      - label: "Recent work photos"
+        name: gallery
+        file: data/gallery.json
+        fields:
+          - label: Photos
+            name: photos
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - {label: Photo, name: image, widget: image, choose_url: false}
+              - {label: "Title (e.g. Bi-fold doors)", name: title, widget: string}
+              - {label: Category, name: category, widget: select, options: ["Windows", "Doors", "French doors", "Patio doors", "Bi-fold doors", "Sliding doors", "Conservatories", "Roof lanterns", "Glass & repairs"]}
+              - {label: "Area (e.g. Croydon)", name: area, widget: string, required: false}
+              - {label: "Short description for Google (alt text)", name: alt, widget: string, required: false}
+      - label: "Review sites (ratings and links)"
+        name: platforms
+        file: data/platforms.json
+        fields:
+          - label: "Google"
+            name: "google"
+            widget: object
+            fields:
+              - {label: "Profile link (Read all reviews)", name: url, widget: string, required: false}
+              - {label: "Score shown (e.g. 4.9 or 100%)", name: score, widget: string, required: false}
+              - {label: "Stars to show (0-5)", name: stars, widget: number, value_type: int, min: 0, max: 5, required: false}
+              - {label: "Number of reviews", name: count, widget: number, value_type: int, required: false}
+              - {label: "Official badge / widget code (optional)", name: widget, widget: text, required: false}
+          - label: "MyBuilder"
+            name: "mybuilder"
+            widget: object
+            fields:
+              - {label: "Profile link (Read all reviews)", name: url, widget: string, required: false}
+              - {label: "Score shown (e.g. 4.9 or 100%)", name: score, widget: string, required: false}
+              - {label: "Stars to show (0-5)", name: stars, widget: number, value_type: int, min: 0, max: 5, required: false}
+              - {label: "Number of reviews", name: count, widget: number, value_type: int, required: false}
+              - {label: "Official badge / widget code (optional)", name: widget, widget: text, required: false}
+          - label: "MyJobQuote"
+            name: "myjobquote"
+            widget: object
+            fields:
+              - {label: "Profile link (Read all reviews)", name: url, widget: string, required: false}
+              - {label: "Score shown (e.g. 4.9 or 100%)", name: score, widget: string, required: false}
+              - {label: "Stars to show (0-5)", name: stars, widget: number, value_type: int, min: 0, max: 5, required: false}
+              - {label: "Number of reviews", name: count, widget: number, value_type: int, required: false}
+              - {label: "Official badge / widget code (optional)", name: widget, widget: text, required: false}
