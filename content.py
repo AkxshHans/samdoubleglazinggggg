@@ -10,7 +10,7 @@ SERVICES = [
     "offer": ["<a href=\"{R}services/upvc-windows/\">uPVC windows</a> — casement and tilt &amp; turn", "<a href=\"{R}services/aluminium-windows/\">Aluminium windows</a> — slim, modern frames",
               "<a href=\"{R}services/french-doors/\">French doors</a>", "<a href=\"{R}services/patio-doors/\">Patio doors</a>", "<a href=\"{R}services/bifold-doors/\">Bi-fold doors</a>",
               "<a href=\"{R}services/aluminium-sliding-doors/\">Aluminium sliding doors</a>", "Front and back doors", "<a href=\"{R}services/conservatories/\">Conservatories</a> and <a href=\"{R}services/roof-lanterns/\">roof lanterns</a>"],
-    "benefits": ["Warmer, quieter rooms", "Better security with multi-point locking", "Colours: white, cream, anthracite grey, golden oak and rosewood", "10-Year Frame Guarantee: Frames – 10 years, Glass – 5 years, Locking mechanisms – 2 years"],
+    "benefits": ["Warmer, quieter rooms", "Better security with multi-point locking", "Colours: white, anthracite grey, black, golden oak and rosewood", "10-Year Frame Guarantee: Frames – 10 years, Glass – 5 years, Locking mechanisms – 2 years"],
     "faqs": [
       ("Do I need measurements to get a quote?", "No. Send a photo and a rough idea of the size if you have it — we measure everything properly at the free survey."),
       ("Can I design my window or door online first?", "Yes — try our <a href=\"{R}design-your-window/\">3D designer</a> to choose the style, colour, glass and handles, then send the design with your quote request."),
@@ -22,7 +22,7 @@ SERVICES = [
     "title": "uPVC Windows London | Supply & Installation | Sam Double Glazing Ltd",
     "desc": "Made-to-measure uPVC windows supplied and fitted across London. Warmer, quieter, more secure homes. Free quotes — call or WhatsApp 07399 331633.",
     "intro": "Made-to-measure uPVC double glazed windows, supplied and fitted by our own team across London — warmer, quieter and more secure rooms with no painting ever again.",
-    "offer": ["Casement and tilt & turn windows", "Replacement of single glazing or old double glazing", "White, cream, anthracite grey and woodgrain (golden oak, rosewood) finishes", "Clear or obscure (frosted) glass", "Multi-point locking and child-safe restrictors", "Removal of your old windows and tidy making-good"],
+    "offer": ["Casement and tilt & turn windows", "Replacement of single glazing or old double glazing", "White, anthracite grey, black and woodgrain (golden oak, rosewood) finishes", "Clear or obscure (frosted) glass", "Multi-point locking and child-safe restrictors", "Removal of your old windows and tidy making-good"],
     "benefits": ["Rooms stay warmer and lose less heat", "Less outside noise from traffic and neighbours", "Better security with multi-point locking", "No painting — just wipe the frames clean"],
     "energy": True,
     "faqs": [
@@ -72,10 +72,10 @@ SERVICES = [
   {
     "slug": "bifold-doors", "group": "Doors", "name": "Bi-fold Doors", "short": "Bi-fold doors", "tag": "Open the whole wall to the garden",
     "icon": "bifold", "img": "illus-bifold-doors", "alt": "Charcoal aluminium bi-fold doors folded open onto a garden patio",
-    "title": "Bi-fold Doors London | Aluminium & uPVC Bifolds | Sam Double Glazing Ltd",
-    "desc": "Aluminium and uPVC bi-fold doors supplied and fitted across London. Fold the whole wall open to the garden. Free quotes — 07399 331633.",
+    "title": "Bi-fold Doors London | Aluminium Bifolds | Sam Double Glazing Ltd",
+    "desc": "Aluminium bi-fold doors supplied and fitted across London. Fold the whole wall open to the garden. Free quotes — 07399 331633.",
     "intro": "Bi-fold doors fold back like a concertina so you can open almost the whole width of the room to the garden — perfect for kitchens, extensions and summer.",
-    "offer": ["Aluminium and uPVC bi-fold doors", "2 to 6 panel layouts", "Fold inward or outward, to the left or right", "A 'traffic door' for everyday use", "Low threshold options", "Colours including black, anthracite grey and white"],
+    "offer": ["Aluminium bi-fold doors", "2 to 6 panel layouts", "Fold inward or outward, to the left or right", "A 'traffic door' for everyday use", "Low threshold options", "Colours including black, anthracite grey and white"],
     "benefits": ["Opens the full width of the opening", "Brings the garden into the room", "Secure locking on every panel", "Warm double glazed panels"],
     "faqs": [
       ("What is a traffic door?", "A single panel that opens on its own, like a normal door, so you don't have to fold the whole set back for everyday use."),

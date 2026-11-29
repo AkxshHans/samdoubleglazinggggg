@@ -278,7 +278,7 @@ def quote_form(R, title="Get your free quote", sub="Tell us about the job — ph
     <div class="fld full"><label for="f-svc">Product</label><select id="f-svc" name="product"><option value="" selected>Please choose</option>{opts}</select></div>
     <div class="fld"><label for="f-w">Width (mm, approx.)</label><input id="f-w" type="text" name="width_mm" inputmode="numeric" placeholder="e.g. 1200"></div>
     <div class="fld"><label for="f-h">Height (mm, approx.)</label><input id="f-h" type="text" name="height_mm" inputmode="numeric" placeholder="e.g. 1050"></div>
-    <div class="fld"><label for="f-col">Colour</label><select id="f-col" name="colour"><option value="">Not sure yet</option>{"".join(f'<option>{c}</option>' for c in ["White", "Cream", "Anthracite Grey", "Golden Oak", "Rosewood", "Other"])}</select></div>
+    <div class="fld"><label for="f-col">Colour</label><select id="f-col" name="colour"><option value="">Not sure yet</option>{"".join(f'<option>{c}</option>' for c in ["White", "Anthracite Grey", "Black", "Golden Oak", "Rosewood", "Other"])}</select></div>
     <div class="fld"><label for="f-hdl">Handles</label><select id="f-hdl" name="handles"><option value="">Not sure yet</option>{"".join(f'<option>{c}</option>' for c in ["White", "Chrome", "Black", "Gold"])}</select></div>
     <div class="fld full"><label for="f-design">Other specifications</label><textarea id="f-design" name="design_details" rows="2" placeholder="Style, glass, opening — or use our 3D designer"></textarea></div>
    </div>
@@ -377,8 +377,8 @@ def service_tiles(R):
     return '<div class="tiles six">' + "".join(f'<a class="tile rv" href="{R}{u}"><span class="tile-im">{img(R, im, alt)}</span><span class="tile-lb">{esc(n)} {ic("arrow")}</span></a>' for n, u, im, alt in HOME_CARDS) + "</div>"
 
 # ---------------- design tool
-CFG_STYLES = [("casement", "uPVC window"), ("french", "French doors"), ("sliding", "Patio / sliding doors"), ("bifold", "Bi-fold doors")]
-CFG_COLOURS = [("#f7f7f5", "White"), ("#efe6cf", "Cream"), ("#383e42", "Anthracite Grey (RAL 7016)"), ("wood:#b5762f", "Golden Oak"), ("wood:#6b2f22", "Rosewood")]
+CFG_STYLES = [("casement", "Casement"), ("tilt-turn", "Tilt & Turn"), ("bay", "Bay Window"), ("sash", "Sash Window"), ("french", "French doors"), ("sliding", "Patio / sliding doors"), ("bifold", "Bi-fold doors")]
+CFG_COLOURS = [("#f7f7f5", "White (RAL 9016)"), ("#383e42", "Anthracite Grey (RAL 7016)"), ("#090909", "Black (RAL 9005)"), ("wood:#b5762f", "Golden Oak (woodgrain finish)"), ("wood:#6b2f22", "Rosewood (woodgrain finish)")]
 CFG_GLASS = [("clear", "Clear"), ("obscure", "Obscure")]
 CFG_HANDLES = [("#f2f2f2", "White"), ("#c9ccd1", "Chrome"), ("#222", "Black"), ("#c9a24a", "Gold")]
 def design_tool(R, full=False):
@@ -628,7 +628,7 @@ def build_design():
     rules = CFG_RULES_DEFAULT.copy(); rules.update(load_json("configurator.json", {}))
     steps = ["Product", "Style", "Size", "Colour", "Glass", "Layout", "Review", "Send"]
     stp = "".join(f'<li><button type="button" data-go="{i + 1}"><b>{i + 1}</b><span>{n}</span></button></li>' for i, n in enumerate(steps))
-    sw = lambda k: "".join(f'<button type="button" class="sw" data-k="{k}" data-v="{v}" title="{n}" aria-label="{n}" style="--c:{v.split(":")[-1]}"{" data-wood" if v.startswith("wood") else ""}><i></i><span>{n.replace(" (RAL 7016)", "")}</span></button>' for v, n in CFG_COLOURS)
+    sw = lambda k: "".join(f'<button type="button" class="sw" data-k="{k}" data-v="{v}" title="{n}" aria-label="{n}" style="--c:{v.split(":")[-1]}"{" data-wood" if v.startswith("wood") else ""}><i></i><span>{n}</span></button>' for v, n in CFG_COLOURS)
     body = f'''<section class="wz-hero"><div class="wrap"><h1>Window &amp; Door Configurator</h1><p>Design · Customise · Get a Free Quote</p></div></section>
 <section class="wz-sec"><div class="wrap">
 <div class="wz" id="wz" data-wa="{WHATSAPP}" data-rules=\'{json.dumps(rules)}\'>
@@ -647,7 +647,7 @@ def build_design():
    <div class="wz-pane" data-step="1"><h2>{ic("cube")}Choose your product</h2><p class="hint">Select the product you'd like to design. You can customise the style, size, colour and glass in the next steps.</p><div class="prods"></div></div>
    <div class="wz-pane" data-step="2"><h2>Style &amp; material</h2>
     <h3>Frame material</h3><div class="opts" data-group="material"><button type="button" data-k="material" data-v="uPVC">uPVC</button><button type="button" data-k="material" data-v="Aluminium">Aluminium</button></div>
-    <div class="only-win"><h3>Opening style</h3><div class="opts"><button type="button" data-k="style" data-v="Casement">Casement</button><button type="button" data-k="style" data-v="Tilt &amp; Turn">Tilt &amp; Turn</button><button type="button" data-k="style" data-v="Push Opening">Push Opening</button></div></div>
+    <div class="only-win"><h3>Opening style</h3><div class="opts"><button type="button" data-k="style" data-v="Casement">Casement</button><button type="button" data-k="style" data-v="Tilt &amp; Turn">Tilt &amp; Turn</button><button type="button" data-k="style" data-v="Bay Window">Bay Window</button><button type="button" data-k="style" data-v="Sash Window">Sash Window</button></div></div>
    </div>
    <div class="wz-pane" data-step="3"><h2>Size</h2><p class="hint">Enter the approximate size of the opening in millimetres.</p>
     <div class="dims"><label>Width (mm)<input type="number" inputmode="numeric" class="in-w" min="300" max="8000" step="10"></label><label>Height (mm)<input type="number" inputmode="numeric" class="in-h" min="300" max="3000" step="10"></label></div>
@@ -665,8 +665,8 @@ def build_design():
     <h3>Handle colour</h3><div class="opts">{"".join(f'<button type="button" class="hsw" data-k="handle" data-v="{n}" style="--c:{v}"><i></i>{n}</button>' for v, n in CFG_HANDLES)}</div>
    </div>
    <div class="wz-pane" data-step="6"><h2>Panel layout &amp; opening</h2>
-    <h3>Number of panels</h3><div class="opts pcount"></div>
-    <h3 class="op-h">Opening or fixed <small>(tap a panel)</small></h3><div class="ptoggles"></div>
+    <div class="bifold-controls" hidden></div><div class="standard-layout-controls"><h3>Number of panels</h3><div class="opts pcount"></div>
+    <h3 class="op-h">Opening or fixed <small>(tap a panel)</small></h3><div class="ptoggles"></div></div>
     <h3>Opening direction</h3><div class="opts"><button type="button" data-k="dir" data-v="Outward">Outward</button><button type="button" data-k="dir" data-v="Inward">Inward</button></div>
     <h3>Handle side <small>(main opening panel)</small></h3><div class="opts"><button type="button" data-k="hand" data-v="Left">Left</button><button type="button" data-k="hand" data-v="Right">Right</button></div>
    </div>

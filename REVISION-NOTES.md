@@ -34,3 +34,25 @@ Open http://localhost:8000. The included `dist/` folder is a preview build; rege
 - Replaced the Bi-fold Doors, Sliding Patio Doors and Conservatories illustration placeholders with AI-generated illustrative images for layout/testing.
 - These are temporary illustrative visuals, **not verified photographs of Sam's installations**. Replace them with Sam's genuine project photos before presenting them as completed work or using them as portfolio evidence.
 - Homepage video and Google reviews remain deferred. FormSubmit activation and a second successful delivery test remain pending with the client.
+
+## 29 November 2026 — client configurator changes
+- Removed the standalone Push Opening style option; the style selector now offers Bay Window instead.
+- For Casement PVC windows taller than 980 mm, the illustration adds a top push-opening/transom section above the main casement sash.
+- Corrected the casement opening indicators and handle positions so the left and right opening sashes show handles on their outer edges, matching the client's reference screenshot.
+- Added a Bay Window illustration with a fixed centre section and two opening side casements. Selecting Bay Window sets a default height of 1500 mm and a three-section layout.
+- Bay-window height threshold and geometry should still be confirmed by the client against his promised technical reference before treating this as a manufacturing drawing. The configurator remains a visual quote aid; final dimensions/design require survey confirmation.
+
+## Client-requested configurator update (29 Nov 2026)
+
+Implemented in source and rebuilt `dist/`:
+- Added Sash Window as a window opening style, with a two-sash vertical-sliding illustration and sliding direction markers.
+- Kept Bay Window and its 1500 mm starting height / fixed-centre, opening-side layout.
+- Removed Cream from the configurator swatches and quote-form colour list, and removed cream mentions from the relevant service copy.
+- Added Black (RAL 9005) globally; labels now display White (RAL 9016) and Anthracite Grey (RAL 7016). Golden Oak and Rosewood are identified as woodgrain finishes, not RAL colours (RAL does not define these foil finishes).
+- Restricted the Bi-fold configurator to Aluminium by forcing Aluminium and hiding the uPVC material choice.
+- Added two three-panel bi-fold configurations: 2 folding sashes + 1 independent master sash (master door left/right selectable), and 3 folding sashes + 0 independent sash (folding direction left/right selectable). The illustration shows fold-direction arrows and handles.
+- Included selected colour/RAL details and bi-fold configuration in the design summary and WhatsApp quote text.
+
+Validation performed: Python build completed (32 indexable pages); `node --check` passed for `site.js` and `configurator.js`; Python compilation passed for `build.py` and `content.py`.
+
+Notes requiring client sign-off: confirm the exact Sash Window hardware/arrow convention, the Bi-fold folding stack direction/hinge detail against the manufacturer's technical drawings, and the exact white/black finish codes with the chosen profile supplier. Woodgrain foil finishes have no universal RAL number.
