@@ -197,7 +197,7 @@ $$('form.qform').forEach(function(form){
   if(qs.get('need'))setNeed(form,qs.get('need'));
   else if(svc)setNeed(form,NEED_BY_SLUG[svc]||'install');
   if(svc&&form.product){var o=$$('option',form.product).filter(function(x){return x.dataset.slug===svc})[0];if(o)form.product.value=o.value}
-  if(qs.get('design')){setNeed(form,'install');form.design_details.value=qs.get('design');var dm=qs.get('design');[['colour',/(White|Cream|Anthracite Grey|Golden Oak|Rosewood)/],['handles',/(White|Chrome|Black|Gold) handle/i]].forEach(function(p){var m=dm.match(p[1]);if(m&&form[p[0]])form[p[0]].value=m[1].replace(/^./,function(c){return c.toUpperCase()})});if(more)more.open=true}
+  if(qs.get('design')){setNeed(form,'install');form.design_details.value=qs.get('design');var dm=qs.get('design');[['colour',/(White|Anthracite Grey|Black|Golden Oak|Rosewood)/],['handles',/(White|Chrome|Black|Gold) handle/i]].forEach(function(p){var m=dm.match(p[1]);if(m&&form[p[0]])form[p[0]].value=m[1].replace(/^./,function(c){return c.toUpperCase()})});if(more)more.open=true}
   ['width','height'].forEach(function(k){if(qs.get(k)&&form[k+'_mm']){form[k+'_mm'].value=qs.get(k);if(more)more.open=true}});
   applyNeed();
   var nx=form.querySelector('[name=_next]');if(nx)nx.value=new URL(form.dataset.next,location.href).href;
