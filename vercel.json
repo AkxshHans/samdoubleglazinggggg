@@ -1,8 +1,7 @@
+
 {
   "framework": null,
-  "buildCommand": "python3 build.py",
   "outputDirectory": "dist",
-  "installCommand": "python3 -m pip install -r requirements.txt",
   "redirects": [
     {
       "source": "/double-glazing-ilford",
