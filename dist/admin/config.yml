@@ -1,7 +1,7 @@
 # Admin panel settings (Decap CMS). Sign in with the GitHub account that owns the repository.
 backend:
   name: github
-  repo: akxshhans/sam-double-glazing
+  repo: AkxshHans/samdoubleglazinggggg
   branch: main
   commit_messages:
     update: "Update {{collection}} via admin"
