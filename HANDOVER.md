@@ -1,3 +1,5 @@
+> **Hosting note:** This older guide contains Netlify-specific setup steps. The current live deployment has been using Vercel. Use `HANDOVER-STATUS.md` as the authoritative current transfer checklist; do not follow the Netlify OAuth instructions unless the site is deliberately moved to Netlify.
+
 # Sam Double Glazing: website handover
 
 ## What's in this project

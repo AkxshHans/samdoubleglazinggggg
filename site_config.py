@@ -41,7 +41,7 @@ SOCIAL = {
 #  widget  : official badge / widget HTML copied from the platform (e.g. MyJobQuote > Badges > Copy Badge Code)
 REVIEW_PLATFORMS = [
     {"key": "google", "name": "Google", "color": "#4285F4", "letter": "G",
-     "url": "https://g.page/r/CYqdpBNqXod7EBE/review",
+     "url": "https://maps.app.goo.gl/uBbdPT43oaHz8xc46?g_st=iwb",
      "score": "", "stars": None, "count": None, "unit": "reviews", "widget": ""},
     {"key": "mybuilder", "name": "MyBuilder", "color": "#e8542e", "letter": "M",
      "url": "", "score": "", "stars": None, "count": None, "unit": "feedback", "widget": ""},
@@ -56,7 +56,9 @@ FEATURED_REVIEWS = []
 
 # Old site URLs -> new pages, so Google rankings carry over.
 # Example: "services.html": "services/", "contact-us.html": "contact/"
-REDIRECTS = {}
+REDIRECTS = {
+    "double-glazing-ilford": "areas/east-london/",
+}
 
 TAGLINE = "Windows • Doors • Double Glazing"
 
@@ -71,7 +73,7 @@ META_PIXEL_ID = ""   # Meta (Facebook/Instagram) Pixel, e.g. "123456789012345"
 # GA_ID (above) = GA4 measurement ID, e.g. "G-ABC123XYZ". Use GA_ID or GTM_ID — not both for the same GA4 property.
 
 # Admin panel (/admin): the GitHub repository that holds this project, "owner/repo-name".
-GITHUB_REPO = "akxshhans/sam-double-glazing"
+GITHUB_REPO = "AkxshHans/samdoubleglazinggggg"
 
 # Homepage cover video (silent, looping). Leave "" to show the still photo only.
 # Put the approved clip in src/video/ and set e.g. HERO_VIDEO = "video/hero.mp4"

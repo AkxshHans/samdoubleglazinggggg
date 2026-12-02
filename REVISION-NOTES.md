@@ -56,3 +56,12 @@ Implemented in source and rebuilt `dist/`:
 Validation performed: Python build completed (32 indexable pages); `node --check` passed for `site.js` and `configurator.js`; Python compilation passed for `build.py` and `content.py`.
 
 Notes requiring client sign-off: confirm the exact Sash Window hardware/arrow convention, the Bi-fold folding stack direction/hinge detail against the manufacturer's technical drawings, and the exact white/black finish codes with the chosen profile supplier. Woodgrain foil finishes have no universal RAL number.
+
+
+## 2 December 2026 — latest client request
+- Added the supplied Sash Window reference image (external/internal views) beneath the Sash Window option in the configurator. The configurator already includes the vertical sliding sash illustration and style selection logic.
+- Updated the Google Reviews links to the newly supplied Google Maps profile URL in both site configuration and CMS data.
+- Added a permanent Vercel redirect for the supplied legacy path `/double-glazing-ilford` to `/areas/east-london/`. The redirect destination must be confirmed by the client; additional legacy URLs require the old sitemap or URL list.
+- Added `vercel.json` with the Python static-site build command, `dist` output directory and redirect configuration.
+- Added `SEO-INDEXING-CHECKLIST.md` with the generated sitemap URL, priority pages for URL inspection and remaining Search Console steps.
+- Added `HANDOVER-STATUS.md` to distinguish repository/source handover from provider account transfers, identify the static-site/CMS limitations, and list client access required for Google Search Console and account ownership changes.
